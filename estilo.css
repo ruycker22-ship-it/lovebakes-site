@@ -1,0 +1,12 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f5f3; color: #251d2b; font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+header { background: #b8325f; color: #fff; padding: 2.5rem 1.25rem; }
+header a { color: #fff; }
+header p { margin: .25rem 0 0; color: #fde8ef; }
+h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
+h2 { margin: 2rem 0 .5rem; font-size: 1.25rem; }
+.faixa, main, footer { max-width: 42rem; margin: 0 auto; }
+main { padding: 1.5rem 1.25rem 2rem; }
+main a { color: #b8325f; }
+footer { padding: 1rem 1.25rem 2rem; font-size: .875rem; color: #5c5262; }
